@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      packages: write   # required to push to GHCR
+      packages: write # required to push to GHCR
     steps:
       - uses: actions/checkout@v4
 

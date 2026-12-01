@@ -2,15 +2,21 @@ window.MathJax = {
   tex: {
     macros: {
       ensuremath: ["{{#1}}", 1],
-      boldsymbol: ["\\mathbf{#1}", 1]
+      boldsymbol: ["\\mathbf{#1}", 1],
     },
-    inlineMath: [["$", "$"], ["\\(", "\\)"]],
-    displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+    inlineMath: [
+      ["$", "$"],
+      ["\\(", "\\)"],
+    ],
+    displayMath: [
+      ["$$", "$$"],
+      ["\\[", "\\]"],
+    ],
   },
   options: {
     ignoreHtmlClass: ".*|",
-    processHtmlClass: "arithmatex"
-  }
+    processHtmlClass: "arithmatex",
+  },
 };
 
 document$.subscribe(() => {
