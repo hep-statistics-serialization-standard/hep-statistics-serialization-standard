@@ -90,6 +90,14 @@ described in the [Committee](#committee) section below.
 If you are interested to become part of the core committee, please open an
 issue. Anyone is allowed to join.
 
+## Formatting
+
+All files in this repository are formatted with [Prettier](https://prettier.io) (version 3.10.1), configured in [`.prettierrc`](.prettierrc); this is checked in CI. Markdown uses an indentation of four spaces, and tables are left as written. Before opening a pull request, run
+
+```
+prettier --write .
+```
+
 ## Emoji-Reactions to Issues, PRs, Discussions and Comments
 
 To keep thread notifications low and avoid comment spam, we use GitHub reactions as a structured tool for project governance. We invite everyone to use these specific emojis.
