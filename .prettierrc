@@ -2,7 +2,10 @@
   "overrides": [
     {
       "files": "*.md",
-      "options": { "tabWidth": 4 }
+      "options": {
+        "tabWidth": 4
+      }
     }
-  ]
+  ],
+  "plugins": ["./tools/prettier-keep-tables.mjs"]
 }
