@@ -3,14 +3,16 @@ title: HS3
 bibliography: hs3.bib
 ---
 
-# About this document {#about-this-document .unnumbered} 
+# About this document {#about-this-document .unnumbered}
+
   ------------------------------------------ 
-  ![image](images/cc0.png){ height=1em style="vertical-align: text-bottom; height:1em" }  To the extent possible under law, the authors have waived all 
-  copyright and related or neighboring rights to this document. For details, 
-  please refer to the *Creative Commons* `CC0` license [@cc0]. 
-  This work is published from: CERN, Geneva. 
+  ![image](images/cc0.png){ height=1em style="vertical-align: text-bottom; height:1em" } To the extent possible under law, the authors have waived all
+  copyright and related or neighboring rights to this document. For details,
+  please refer to the _Creative Commons_ `CC0` license [@cc0].
+  This work is published from: CERN, Geneva.
   ------------------------------------------
- 
+
+
 {% include-markdown "chapters/1_introduction.md" %}
 
 {% include-markdown "chapters/2_toplevels.md" %}
@@ -49,5 +51,6 @@ bibliography: hs3.bib
 
 {% include-markdown "chapters/3.5_axes.md" %}
 
-# References 
+# References
+
 \bibliography
