@@ -3,10 +3,10 @@ name: Build & Deploy Documentation
 on:
   pull_request:
     types: [opened, reopened, ready_for_review, synchronize]
-    branches: ['**']              # run builds for any PR branch
+    branches: ["**"] # run builds for any PR branch
   push:
-    branches: [ master ]          # run builds + deploy when master changes
-  workflow_dispatch:              # allow manual runs if desired
+    branches: [master] # run builds + deploy when master changes
+  workflow_dispatch: # allow manual runs if desired
 
 permissions:
   contents: read
@@ -51,8 +51,8 @@ jobs:
     if: ${{ github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/master') }}
     runs-on: ubuntu-latest
     container:
-#      image: squidfunk/mkdocs-material:latest
-       image: squidfunk/mkdocs-material:9.7.6
+      #      image: squidfunk/mkdocs-material:latest
+      image: squidfunk/mkdocs-material:9.7.6
     steps:
       - uses: actions/checkout@v4
 
@@ -84,7 +84,7 @@ jobs:
   deploy:
     if: |
       github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'push' && github.ref == 'refs/heads/master')  
+      (github.event_name == 'push' && github.ref == 'refs/heads/master')
     needs: [build-site]
     runs-on: ubuntu-latest
     steps:
@@ -98,7 +98,7 @@ jobs:
       # Don’t run Jekyll at all. Just serve these files exactly as they are.
       - name: Ensure GitHub Pages serves static site (disable Jekyll)
         run: touch site/.nojekyll
-          
+
       # Push the rendered site to the user/org Pages repo at gh-pages
       - name: Deploy to external GitHub Pages repo
         uses: peaceiris/actions-gh-pages@v4
